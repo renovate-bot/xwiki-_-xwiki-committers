@@ -550,6 +550,10 @@ repositories:
   managed-dependencies-maven-plugin:
     emeritus:
       - aubincleme
+  markdown-export:
+    jira: MDEXPORT
+    committers:
+      - gohrner
   mediawiki:
     committers:
       - raphj
